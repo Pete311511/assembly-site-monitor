@@ -1,8 +1,8 @@
 {
   "app": "Assembly Site Monitor",
-  "now": "2026-12-29T22:28:11Z",
+  "now": "2026-12-30T02:57:30Z",
   "overall": "red",
-  "last_run_finished": "2026-12-29T22:28:11Z",
+  "last_run_finished": "2026-12-30T02:57:30Z",
   "results": [
     {
       "id": "home",
@@ -12,11 +12,11 @@
       "critical": true,
       "status": "ok",
       "http_status": 200,
-      "response_ms": 521,
+      "response_ms": 675,
       "bytes": 59997,
       "title": "Home | Assembly Festival",
       "message": "OK",
-      "checked_at": "2026-12-29T22:28:06Z"
+      "checked_at": "2026-12-30T02:57:24Z"
     },
     {
       "id": "whats-on",
@@ -26,11 +26,11 @@
       "critical": true,
       "status": "ok",
       "http_status": 200,
-      "response_ms": 702,
-      "bytes": 291076,
+      "response_ms": 1065,
+      "bytes": 291848,
       "title": "What's On | Assembly Festival | Edinburgh Fringe 2026",
       "message": "OK",
-      "checked_at": "2026-12-29T22:28:07Z"
+      "checked_at": "2026-12-30T02:57:25Z"
     },
     {
       "id": "venues",
@@ -40,11 +40,11 @@
       "critical": true,
       "status": "ok",
       "http_status": 200,
-      "response_ms": 517,
-      "bytes": 130133,
+      "response_ms": 501,
+      "bytes": 130159,
       "title": "Our Venues | Assembly Festival",
       "message": "OK",
-      "checked_at": "2026-12-29T22:28:07Z"
+      "checked_at": "2026-12-30T02:57:25Z"
     },
     {
       "id": "access",
@@ -54,11 +54,11 @@
       "critical": false,
       "status": "ok",
       "http_status": 200,
-      "response_ms": 568,
+      "response_ms": 609,
       "bytes": 92197,
       "title": "Access | Assembly Festival",
       "message": "OK",
-      "checked_at": "2026-12-29T22:28:08Z"
+      "checked_at": "2026-12-30T02:57:26Z"
     },
     {
       "id": "faqs",
@@ -68,11 +68,11 @@
       "critical": false,
       "status": "ok",
       "http_status": 200,
-      "response_ms": 544,
+      "response_ms": 665,
       "bytes": 138506,
       "title": "FAQs | Assembly Festival",
       "message": "OK",
-      "checked_at": "2026-12-29T22:28:08Z"
+      "checked_at": "2026-12-30T02:57:27Z"
     },
     {
       "id": "api-home",
@@ -82,11 +82,11 @@
       "critical": true,
       "status": "ok",
       "http_status": 200,
-      "response_ms": 274,
+      "response_ms": 203,
       "bytes": 2739,
       "title": "",
       "message": "OK",
-      "checked_at": "2026-12-29T22:28:08Z"
+      "checked_at": "2026-12-30T02:57:27Z"
     },
     {
       "id": "api-whats-on",
@@ -96,11 +96,11 @@
       "critical": true,
       "status": "ok",
       "http_status": 200,
-      "response_ms": 205,
+      "response_ms": 196,
       "bytes": 841,
       "title": "",
       "message": "OK",
-      "checked_at": "2026-12-29T22:28:09Z"
+      "checked_at": "2026-12-30T02:57:27Z"
     },
     {
       "id": "api-alerts",
@@ -110,11 +110,11 @@
       "critical": false,
       "status": "ok",
       "http_status": 200,
-      "response_ms": 233,
+      "response_ms": 579,
       "bytes": 2,
       "title": "",
       "message": "OK",
-      "checked_at": "2026-12-29T22:28:09Z"
+      "checked_at": "2026-12-30T02:57:27Z"
     },
     {
       "id": "api-sponsors",
@@ -124,11 +124,11 @@
       "critical": false,
       "status": "ok",
       "http_status": 200,
-      "response_ms": 290,
+      "response_ms": 227,
       "bytes": 7222,
       "title": "",
       "message": "OK",
-      "checked_at": "2026-12-29T22:28:09Z"
+      "checked_at": "2026-12-30T02:57:28Z"
     },
     {
       "id": "api-partners",
@@ -138,11 +138,11 @@
       "critical": false,
       "status": "ok",
       "http_status": 200,
-      "response_ms": 327,
+      "response_ms": 307,
       "bytes": 1224,
       "title": "",
       "message": "OK",
-      "checked_at": "2026-12-29T22:28:09Z"
+      "checked_at": "2026-12-30T02:57:28Z"
     },
     {
       "id": "shows-search",
@@ -152,11 +152,11 @@
       "critical": true,
       "status": "broken",
       "http_status": 200,
-      "response_ms": 292,
+      "response_ms": 252,
       "bytes": 65,
       "title": "",
       "message": "No shows returned from search",
-      "checked_at": "2026-12-29T22:28:10Z"
+      "checked_at": "2026-12-30T02:57:28Z"
     },
     {
       "id": "ticket-availability",
@@ -166,11 +166,11 @@
       "critical": true,
       "status": "broken",
       "http_status": 200,
-      "response_ms": 209,
+      "response_ms": 208,
       "bytes": 64,
       "title": "",
       "message": "No shows with performance IDs found",
-      "checked_at": "2026-12-29T22:28:10Z"
+      "checked_at": "2026-12-30T02:57:28Z"
     },
     {
       "id": "cms-health",
@@ -180,11 +180,11 @@
       "critical": true,
       "status": "ok",
       "http_status": 200,
-      "response_ms": 831,
+      "response_ms": 855,
       "bytes": 15,
       "title": "",
       "message": "OK",
-      "checked_at": "2026-12-29T22:28:11Z"
+      "checked_at": "2026-12-30T02:57:29Z"
     }
   ],
   "incidents": [
@@ -3775,228 +3775,6 @@
     }
   ],
   "history": [
-    {
-      "checked_at": "2026-11-20T10:29:33Z",
-      "overall": "red",
-      "results": [
-        {
-          "id": "home",
-          "label": "Homepage",
-          "url": "https://assemblyfestival.com/",
-          "kind": "page",
-          "critical": true,
-          "status": "ok",
-          "http_status": 200,
-          "response_ms": 409,
-          "bytes": 60070,
-          "title": "Home | Assembly Festival",
-          "message": "OK",
-          "checked_at": "2026-11-20T10:29:27Z"
-        },
-        {
-          "id": "whats-on",
-          "label": "What's On",
-          "url": "https://assemblyfestival.com/whats-on",
-          "kind": "page",
-          "critical": true,
-          "status": "ok",
-          "http_status": 200,
-          "response_ms": 706,
-          "bytes": 291149,
-          "title": "What's On | Assembly Festival | Edinburgh Fringe 2026",
-          "message": "OK",
-          "checked_at": "2026-11-20T10:29:28Z"
-        },
-        {
-          "id": "venues",
-          "label": "Venues",
-          "url": "https://assemblyfestival.com/venues",
-          "kind": "page",
-          "critical": true,
-          "status": "ok",
-          "http_status": 200,
-          "response_ms": 500,
-          "bytes": 130206,
-          "title": "Our Venues | Assembly Festival",
-          "message": "OK",
-          "checked_at": "2026-11-20T10:29:28Z"
-        },
-        {
-          "id": "access",
-          "label": "Access",
-          "url": "https://assemblyfestival.com/access",
-          "kind": "page",
-          "critical": false,
-          "status": "ok",
-          "http_status": 200,
-          "response_ms": 351,
-          "bytes": 92236,
-          "title": "Access | Assembly Festival",
-          "message": "OK",
-          "checked_at": "2026-11-20T10:29:29Z"
-        },
-        {
-          "id": "faqs",
-          "label": "FAQs",
-          "url": "https://assemblyfestival.com/faqs",
-          "kind": "page",
-          "critical": false,
-          "status": "ok",
-          "http_status": 200,
-          "response_ms": 681,
-          "bytes": 138521,
-          "title": "FAQs | Assembly Festival",
-          "message": "OK",
-          "checked_at": "2026-11-20T10:29:29Z"
-        },
-        {
-          "id": "api-home",
-          "label": "API: home page",
-          "url": "https://assemblyfestival.com/api/pages/home",
-          "kind": "api",
-          "critical": true,
-          "status": "ok",
-          "http_status": 200,
-          "response_ms": 249,
-          "bytes": 2739,
-          "title": "",
-          "message": "OK",
-          "checked_at": "2026-11-20T10:29:29Z"
-        },
-        {
-          "id": "api-whats-on",
-          "label": "API: what's on page",
-          "url": "https://assemblyfestival.com/api/pages/whats-on",
-          "kind": "api",
-          "critical": true,
-          "status": "ok",
-          "http_status": 200,
-          "response_ms": 250,
-          "bytes": 841,
-          "title": "",
-          "message": "OK",
-          "checked_at": "2026-11-20T10:29:30Z"
-        },
-        {
-          "id": "api-alerts",
-          "label": "API: alerts",
-          "url": "https://assemblyfestival.com/api/alerts",
-          "kind": "api",
-          "critical": false,
-          "status": "ok",
-          "http_status": 200,
-          "response_ms": 289,
-          "bytes": 2,
-          "title": "",
-          "message": "OK",
-          "checked_at": "2026-11-20T10:29:30Z"
-        },
-        {
-          "id": "api-sponsors",
-          "label": "API: sponsors",
-          "url": "https://assemblyfestival.com/api/sponsors",
-          "kind": "api",
-          "critical": false,
-          "status": "ok",
-          "http_status": 200,
-          "response_ms": 241,
-          "bytes": 7222,
-          "title": "",
-          "message": "OK",
-          "checked_at": "2026-11-20T10:29:30Z"
-        },
-        {
-          "id": "api-partners",
-          "label": "API: partners",
-          "url": "https://assemblyfestival.com/api/partners",
-          "kind": "api",
-          "critical": false,
-          "status": "ok",
-          "http_status": 200,
-          "response_ms": 281,
-          "bytes": 1224,
-          "title": "",
-          "message": "OK",
-          "checked_at": "2026-11-20T10:29:31Z"
-        },
-        {
-          "id": "shows-search",
-          "label": "Shows loading",
-          "url": "https://assemblyfestival.com/api/projects/search?limit=12&page=1",
-          "kind": "projects-search",
-          "critical": true,
-          "status": "broken",
-          "http_status": 200,
-          "response_ms": 315,
-          "bytes": 65,
-          "title": "",
-          "message": "No shows returned from search",
-          "checked_at": "2026-11-20T10:29:31Z"
-        },
-        {
-          "id": "ticket-availability",
-          "label": "Ticket availability",
-          "url": "https://assemblyfestival.com/api/projects/search?limit=8&page=1",
-          "kind": "ticket-availability",
-          "critical": true,
-          "status": "broken",
-          "http_status": 200,
-          "response_ms": 233,
-          "bytes": 64,
-          "title": "",
-          "message": "No shows with performance IDs found",
-          "checked_at": "2026-11-20T10:29:31Z"
-        },
-        {
-          "id": "cms-health",
-          "label": "CMS health",
-          "url": "https://assemblyfestival.pazaz.studio/server/health",
-          "kind": "cms",
-          "critical": true,
-          "status": "ok",
-          "http_status": 200,
-          "response_ms": 1003,
-          "bytes": 15,
-          "title": "",
-          "message": "OK",
-          "checked_at": "2026-11-20T10:29:32Z"
-        }
-      ],
-      "build": {
-        "checked_at": "2026-11-20T10:29:33Z",
-        "fingerprint": "aac28e7fc4fe73f4",
-        "asset_count": 27,
-        "assets": [
-          "https://assemblyfestival.com/_nuxt/7mw9s3pr.js",
-          "https://assemblyfestival.com/_nuxt/8M48Clo-.js",
-          "https://assemblyfestival.com/_nuxt/BOJ6PFNW.js",
-          "https://assemblyfestival.com/_nuxt/BdkTtHbZ.js",
-          "https://assemblyfestival.com/_nuxt/Beph7LfQ.js",
-          "https://assemblyfestival.com/_nuxt/BmKOBLSZ.js",
-          "https://assemblyfestival.com/_nuxt/Bxei4I2E.js",
-          "https://assemblyfestival.com/_nuxt/CRUP9820.js",
-          "https://assemblyfestival.com/_nuxt/CbeHEmkY.js",
-          "https://assemblyfestival.com/_nuxt/CnXvz-KP.js",
-          "https://assemblyfestival.com/_nuxt/CyDIUuOC.js",
-          "https://assemblyfestival.com/_nuxt/DERUoLpg.js",
-          "https://assemblyfestival.com/_nuxt/DJ63DtQD.js",
-          "https://assemblyfestival.com/_nuxt/DMEobfEa.js",
-          "https://assemblyfestival.com/_nuxt/Dc7bNTTh.js",
-          "https://assemblyfestival.com/_nuxt/DgXAzfF5.js",
-          "https://assemblyfestival.com/_nuxt/LoadingIndicator.Bnt7Wq-_.css",
-          "https://assemblyfestival.com/_nuxt/Selector.DkglTvbv.css",
-          "https://assemblyfestival.com/_nuxt/WEiCkGWJ.js",
-          "https://assemblyfestival.com/_nuxt/autoplay.C4pISY0M.css",
-          "https://assemblyfestival.com/_nuxt/bM3XRFVW.js",
-          "https://assemblyfestival.com/_nuxt/dBHVo47W.js",
-          "https://assemblyfestival.com/_nuxt/default.BmHxC4E5.css",
-          "https://assemblyfestival.com/_nuxt/entry.BRtM32R4.css",
-          "https://assemblyfestival.com/_nuxt/index.CwytDoMj.css",
-          "https://assemblyfestival.com/_nuxt/kew-RG5l.js",
-          "https://assemblyfestival.com/_nuxt/pagination.CwamqhTN.css"
-        ]
-      }
-    },
     {
       "checked_at": "2026-11-20T18:46:22Z",
       "overall": "red",
@@ -30106,10 +29884,232 @@
           "https://assemblyfestival.com/_nuxt/pagination.CwamqhTN.css"
         ]
       }
+    },
+    {
+      "checked_at": "2026-12-30T02:57:30Z",
+      "overall": "red",
+      "results": [
+        {
+          "id": "home",
+          "label": "Homepage",
+          "url": "https://assemblyfestival.com/",
+          "kind": "page",
+          "critical": true,
+          "status": "ok",
+          "http_status": 200,
+          "response_ms": 675,
+          "bytes": 59997,
+          "title": "Home | Assembly Festival",
+          "message": "OK",
+          "checked_at": "2026-12-30T02:57:24Z"
+        },
+        {
+          "id": "whats-on",
+          "label": "What's On",
+          "url": "https://assemblyfestival.com/whats-on",
+          "kind": "page",
+          "critical": true,
+          "status": "ok",
+          "http_status": 200,
+          "response_ms": 1065,
+          "bytes": 291848,
+          "title": "What's On | Assembly Festival | Edinburgh Fringe 2026",
+          "message": "OK",
+          "checked_at": "2026-12-30T02:57:25Z"
+        },
+        {
+          "id": "venues",
+          "label": "Venues",
+          "url": "https://assemblyfestival.com/venues",
+          "kind": "page",
+          "critical": true,
+          "status": "ok",
+          "http_status": 200,
+          "response_ms": 501,
+          "bytes": 130159,
+          "title": "Our Venues | Assembly Festival",
+          "message": "OK",
+          "checked_at": "2026-12-30T02:57:25Z"
+        },
+        {
+          "id": "access",
+          "label": "Access",
+          "url": "https://assemblyfestival.com/access",
+          "kind": "page",
+          "critical": false,
+          "status": "ok",
+          "http_status": 200,
+          "response_ms": 609,
+          "bytes": 92197,
+          "title": "Access | Assembly Festival",
+          "message": "OK",
+          "checked_at": "2026-12-30T02:57:26Z"
+        },
+        {
+          "id": "faqs",
+          "label": "FAQs",
+          "url": "https://assemblyfestival.com/faqs",
+          "kind": "page",
+          "critical": false,
+          "status": "ok",
+          "http_status": 200,
+          "response_ms": 665,
+          "bytes": 138506,
+          "title": "FAQs | Assembly Festival",
+          "message": "OK",
+          "checked_at": "2026-12-30T02:57:27Z"
+        },
+        {
+          "id": "api-home",
+          "label": "API: home page",
+          "url": "https://assemblyfestival.com/api/pages/home",
+          "kind": "api",
+          "critical": true,
+          "status": "ok",
+          "http_status": 200,
+          "response_ms": 203,
+          "bytes": 2739,
+          "title": "",
+          "message": "OK",
+          "checked_at": "2026-12-30T02:57:27Z"
+        },
+        {
+          "id": "api-whats-on",
+          "label": "API: what's on page",
+          "url": "https://assemblyfestival.com/api/pages/whats-on",
+          "kind": "api",
+          "critical": true,
+          "status": "ok",
+          "http_status": 200,
+          "response_ms": 196,
+          "bytes": 841,
+          "title": "",
+          "message": "OK",
+          "checked_at": "2026-12-30T02:57:27Z"
+        },
+        {
+          "id": "api-alerts",
+          "label": "API: alerts",
+          "url": "https://assemblyfestival.com/api/alerts",
+          "kind": "api",
+          "critical": false,
+          "status": "ok",
+          "http_status": 200,
+          "response_ms": 579,
+          "bytes": 2,
+          "title": "",
+          "message": "OK",
+          "checked_at": "2026-12-30T02:57:27Z"
+        },
+        {
+          "id": "api-sponsors",
+          "label": "API: sponsors",
+          "url": "https://assemblyfestival.com/api/sponsors",
+          "kind": "api",
+          "critical": false,
+          "status": "ok",
+          "http_status": 200,
+          "response_ms": 227,
+          "bytes": 7222,
+          "title": "",
+          "message": "OK",
+          "checked_at": "2026-12-30T02:57:28Z"
+        },
+        {
+          "id": "api-partners",
+          "label": "API: partners",
+          "url": "https://assemblyfestival.com/api/partners",
+          "kind": "api",
+          "critical": false,
+          "status": "ok",
+          "http_status": 200,
+          "response_ms": 307,
+          "bytes": 1224,
+          "title": "",
+          "message": "OK",
+          "checked_at": "2026-12-30T02:57:28Z"
+        },
+        {
+          "id": "shows-search",
+          "label": "Shows loading",
+          "url": "https://assemblyfestival.com/api/projects/search?limit=12&page=1",
+          "kind": "projects-search",
+          "critical": true,
+          "status": "broken",
+          "http_status": 200,
+          "response_ms": 252,
+          "bytes": 65,
+          "title": "",
+          "message": "No shows returned from search",
+          "checked_at": "2026-12-30T02:57:28Z"
+        },
+        {
+          "id": "ticket-availability",
+          "label": "Ticket availability",
+          "url": "https://assemblyfestival.com/api/projects/search?limit=8&page=1",
+          "kind": "ticket-availability",
+          "critical": true,
+          "status": "broken",
+          "http_status": 200,
+          "response_ms": 208,
+          "bytes": 64,
+          "title": "",
+          "message": "No shows with performance IDs found",
+          "checked_at": "2026-12-30T02:57:28Z"
+        },
+        {
+          "id": "cms-health",
+          "label": "CMS health",
+          "url": "https://assemblyfestival.pazaz.studio/server/health",
+          "kind": "cms",
+          "critical": true,
+          "status": "ok",
+          "http_status": 200,
+          "response_ms": 855,
+          "bytes": 15,
+          "title": "",
+          "message": "OK",
+          "checked_at": "2026-12-30T02:57:29Z"
+        }
+      ],
+      "build": {
+        "checked_at": "2026-12-30T02:57:30Z",
+        "fingerprint": "aac28e7fc4fe73f4",
+        "asset_count": 27,
+        "assets": [
+          "https://assemblyfestival.com/_nuxt/7mw9s3pr.js",
+          "https://assemblyfestival.com/_nuxt/8M48Clo-.js",
+          "https://assemblyfestival.com/_nuxt/BOJ6PFNW.js",
+          "https://assemblyfestival.com/_nuxt/BdkTtHbZ.js",
+          "https://assemblyfestival.com/_nuxt/Beph7LfQ.js",
+          "https://assemblyfestival.com/_nuxt/BmKOBLSZ.js",
+          "https://assemblyfestival.com/_nuxt/Bxei4I2E.js",
+          "https://assemblyfestival.com/_nuxt/CRUP9820.js",
+          "https://assemblyfestival.com/_nuxt/CbeHEmkY.js",
+          "https://assemblyfestival.com/_nuxt/CnXvz-KP.js",
+          "https://assemblyfestival.com/_nuxt/CyDIUuOC.js",
+          "https://assemblyfestival.com/_nuxt/DERUoLpg.js",
+          "https://assemblyfestival.com/_nuxt/DJ63DtQD.js",
+          "https://assemblyfestival.com/_nuxt/DMEobfEa.js",
+          "https://assemblyfestival.com/_nuxt/Dc7bNTTh.js",
+          "https://assemblyfestival.com/_nuxt/DgXAzfF5.js",
+          "https://assemblyfestival.com/_nuxt/LoadingIndicator.Bnt7Wq-_.css",
+          "https://assemblyfestival.com/_nuxt/Selector.DkglTvbv.css",
+          "https://assemblyfestival.com/_nuxt/WEiCkGWJ.js",
+          "https://assemblyfestival.com/_nuxt/autoplay.C4pISY0M.css",
+          "https://assemblyfestival.com/_nuxt/bM3XRFVW.js",
+          "https://assemblyfestival.com/_nuxt/dBHVo47W.js",
+          "https://assemblyfestival.com/_nuxt/default.BmHxC4E5.css",
+          "https://assemblyfestival.com/_nuxt/entry.BRtM32R4.css",
+          "https://assemblyfestival.com/_nuxt/index.CwytDoMj.css",
+          "https://assemblyfestival.com/_nuxt/kew-RG5l.js",
+          "https://assemblyfestival.com/_nuxt/pagination.CwamqhTN.css"
+        ]
+      }
     }
   ],
   "build": {
-    "checked_at": "2026-12-29T22:28:11Z",
+    "checked_at": "2026-12-30T02:57:30Z",
     "fingerprint": "aac28e7fc4fe73f4",
     "asset_count": 27,
     "assets": [
